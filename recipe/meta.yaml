@@ -3,7 +3,7 @@
 
 package:
   name: r-aleplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7ce4a9721573bb28b0bbdc4d24645955165eda9cc630fd13dc47b57e14a2532d
 
 build:
-  number: 6
+  number: 7
   noarch: generic
   rpaths:
     - lib/R/lib/
